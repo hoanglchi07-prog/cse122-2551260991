@@ -1,0 +1,91 @@
+ * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f4f4;
+            padding: 30px 15px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .khung-km {
+            width: 860px;
+            background-color: #FFFFFF;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+        }
+
+        header {
+            background-color: #C8102E;
+            color: #FFFFFF;
+            padding: 14px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .dai-phu {
+            background-color: #FBE3E8;
+            color: #C8102E;
+            font-weight: 700;
+            padding: 7px;
+            text-align: center;
+            font-size: 16px;
+        }
+
+        .noi-dung {
+            padding: 25px 30px 35px;
+        }
+
+        .khoi-tren {
+            width: 56%;
+            margin-left: 44%;
+            padding-left: 22px;
+            border-left: 1px solid #e0e0e0;
+            overflow: hidden;
+        }
+
+        .anh-sp {
+            float: right;
+            width: 155px;
+            height: auto;
+            margin-left: 16px;
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        .khoi-duoi {
+            clear: both;
+            margin-top: 22px;
+            width: 56%;
+        }
+
+        h3.tieu-de-muc {
+            color: #C8102E;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+
+        h3.tieu-de-muc::before {
+            content: "□ ";
+            font-weight: normal;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-bottom: 16px;
+            font-size: 14px;
+            line-height: 1.5;
+            color: #222;
+        }
+
+        ul li {
+            margin-bottom: 6px;
+        }
