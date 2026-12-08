@@ -1,0 +1,9 @@
+# Hệ điều hành & trình soạn thảo
+.DS_Store
+Thumbs.db
+*.log
+
+# Thư mục phụ thuộc & bản build
+node_modules/
+dist/
+build/
