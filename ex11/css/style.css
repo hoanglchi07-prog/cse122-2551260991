@@ -25,3 +25,27 @@ body {
   font-size: 14px;
   line-height: 1.5;
 }
+/* 2. Khung chính căn giữa và phần tiêu đề */
+.photo-gallery {
+  width: 100%;
+  max-width: var(--gallery-width);
+  margin: 0 auto;
+}
+
+.gallery-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.gallery-header h1 {
+  margin: 0 0 8px;
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.gallery-header p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text-muted);
+}
