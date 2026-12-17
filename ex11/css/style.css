@@ -49,3 +49,30 @@ body {
   font-size: 14px;
   color: var(--text-muted);
 }
+/* 3. Lưới 3 cột đều nhau */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--grid-gap);
+}
+
+/* 4. Khung từng ảnh (.photo-card), ảnh (.photo-img) và chú thích (.photo-caption) */
+.photo-card {
+  margin: 0;
+  background-color: var(--card-bg);
+  border-radius: var(--card-radius);
+  overflow: hidden;
+}
+
+.photo-img {
+  display: block;
+  width: 100%;
+  height: var(--photo-height);
+  object-fit: cover;
+}
+
+.photo-caption {
+  padding: 12px 14px;
+  font-size: 14px;
+  color: var(--text-main);
+}
