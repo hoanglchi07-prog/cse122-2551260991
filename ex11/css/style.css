@@ -1,0 +1,11 @@
+/* Khai báo màu và kích thước dùng chung cho thư viện ảnh */
+:root {
+  --bg-page: #0f172a;
+  --card-bg: #1e293b;
+  --text-main: #e2e8f0;
+  --text-muted: #94a3b8;
+  --gallery-width: 1000px;
+  --grid-gap: 18px;
+  --card-radius: 10px;
+  --photo-height: 170px;
+}
