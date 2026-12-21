@@ -68,3 +68,35 @@ function validateConfirmPassword() {
     showSuccess(confirmPassword, message);
     return true;
 }
+function showError(input, message, text) {
+    input.classList.remove("valid");
+    input.classList.add("invalid");
+
+    input.setAttribute("aria-invalid", "true");
+
+    message.classList.remove("valid");
+    message.classList.add("invalid");
+    message.textContent = "✗ " + text;
+}
+
+function showSuccess(input, message) {
+    input.classList.remove("invalid");
+    input.classList.add("valid");
+
+    input.setAttribute("aria-invalid", "false");
+
+    message.classList.remove("invalid");
+    message.classList.add("valid");
+    message.textContent = "✓ Hợp lệ";
+}
+
+fullName.addEventListener("input", validateFullName);
+
+email.addEventListener("input", validateEmail);
+
+password.addEventListener("input", validatePassword);
+
+confirmPassword.addEventListener("input", validateConfirmPassword);
+
+form.addEventListener("submit", function (event) {
+    event.preventDefault();
