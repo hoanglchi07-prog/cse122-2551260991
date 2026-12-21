@@ -100,3 +100,45 @@ body {
     border: 2px solid var(--color-success);
     background-color: var(--color-white);
 }
+.validation-message {
+    min-height: 22px;
+    margin-top: 5px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.validation-message.invalid {
+    color: var(--color-error);
+}
+
+.validation-message.valid {
+    color: var(--color-success);
+}
+
+.submit-btn {
+    display: block;
+    width: 100%;
+    min-height: 48px;
+    margin-top: 8px;
+    border: none;
+    border-radius: var(--radius-input);
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.submit-btn:hover {
+    background-color: #9a3412;
+}
+
+.submit-btn:focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 3px;
+}
+
+.submit-btn:active {
+    transform: scale(0.99);
+}
