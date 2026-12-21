@@ -43,3 +43,12 @@ body {
     border-radius: var(--radius-card);
     box-shadow: 0 8px 24px rgba(124, 45, 18, 0.08);
 }
+.form-heading {
+    margin-bottom: 24px;
+}
+.form-heading h1 {
+    margin-bottom: 4px;
+    color: var(--color-primary);
+    font-size: 26px;
+    font-weight: 700;
+}
