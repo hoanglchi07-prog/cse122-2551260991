@@ -19,3 +19,17 @@ function validateFullName() {
     showSuccess(fullName, message);
     return true;
 }
+function validateEmail() {
+    const value = email.value.trim();
+    const message = document.getElementById("emailMessage");
+
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (!emailPattern.test(value)) {
+        showError(email, message, "Email không hợp lệ.");
+        return false;
+    }
+
+    showSuccess(email, message);
+    return true;
+}
