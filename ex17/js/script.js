@@ -100,3 +100,23 @@ confirmPassword.addEventListener("input", validateConfirmPassword);
 
 form.addEventListener("submit", function (event) {
     event.preventDefault();
+
+    const isFullNameValid = validateFullName();
+    const isEmailValid = validateEmail();
+    const isPasswordValid = validatePassword();
+    const isConfirmPasswordValid = validateConfirmPassword();
+
+    const isFormValid =
+        isFullNameValid &&
+        isEmailValid &&
+        isPasswordValid &&
+        isConfirmPasswordValid;
+
+    if (isFormValid) {
+        formMessage.textContent = "✓ Đăng ký thành công!";
+        formMessage.className = "form-message success";
+    } else {
+        formMessage.textContent = "✗ Vui lòng kiểm tra lại thông tin.";
+        formMessage.className = "form-message error";
+    }
+});
