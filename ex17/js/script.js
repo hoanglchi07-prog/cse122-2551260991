@@ -33,3 +33,38 @@ function validateEmail() {
     showSuccess(email, message);
     return true;
 }
+function validatePassword() {
+    const value = password.value;
+    const message = document.getElementById("passwordMessage");
+
+    if (value.length < 6) {
+        showError(password, message, "Mật khẩu phải có ít nhất 6 ký tự.");
+        return false;
+    }
+
+    showSuccess(password, message);
+
+    if (confirmPassword.value !== "") {
+        validateConfirmPassword();
+    }
+
+    return true;
+}
+
+function validateConfirmPassword() {
+    const value = confirmPassword.value;
+    const message = document.getElementById("confirmPasswordMessage");
+
+    if (value === "") {
+        showError(confirmPassword, message, "Vui lòng xác nhận mật khẩu.");
+        return false;
+    }
+
+    if (value !== password.value) {
+        showError(confirmPassword, message, "Mật khẩu xác nhận không khớp.");
+        return false;
+    }
+
+    showSuccess(confirmPassword, message);
+    return true;
+}
