@@ -15,6 +15,13 @@ Mỗi bài tập được lưu trong một thư mục riêng:
 - `ex03/`: Trang giới thiệu Vịnh Hạ Long.
 - `ex04/`: Trang giới thiệu Đà Nẵng.
 - `ex05/`: Trang giới thiệu Công ty Hoa tươi Nhân Ái.
+- `ex06/`: Bảng danh sách "Các món ngon Hà Nội".
+- `ex07/`: Trang chương trình khuyến mãi dầu gội Double Rich.
+- `ex08/`: Cổng thông tin chuyên mục "Ai? Cái gì? Ở đâu".
+- `ex09/`: Trang Hồ sơ cá nhân trực tuyến.
+- `ex10/`: Trang Biểu mẫu liên hệ khách hàng.
+- `ex11/`: Thư viện ảnh danh thắng Việt Nam (figure / figcaption).
+- `ex17/`: Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation)
 
 ## 3. Technologies
 
