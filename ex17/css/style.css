@@ -142,3 +142,41 @@ body {
 .submit-btn:active {
     transform: scale(0.99);
 }
+.form-message {
+    margin-top: 14px;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.form-message.success {
+    color: var(--color-success);
+}
+
+.form-message.error {
+    color: var(--color-error);
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 24px 14px;
+    }
+
+    .registration-form {
+        padding: 24px 18px;
+    }
+
+    .form-heading h1 {
+        font-size: 23px;
+    }
+}
+
+@media (max-width: 360px) {
+    .registration-form {
+        padding: 20px 14px;
+    }
+
+    .form-heading h1 {
+        font-size: 21px;
+    }
+}
