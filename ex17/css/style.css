@@ -52,3 +52,18 @@ body {
     font-size: 26px;
     font-weight: 700;
 }
+.form-heading p {
+    color: var(--color-muted);
+    font-size: 14px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 15px;
+    font-weight: 700;
+}
