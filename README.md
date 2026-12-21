@@ -21,7 +21,7 @@ Mỗi bài tập được lưu trong một thư mục riêng:
 - `ex09/`: Trang Hồ sơ cá nhân trực tuyến.
 - `ex10/`: Trang Biểu mẫu liên hệ khách hàng.
 - `ex11/`: Thư viện ảnh danh thắng Việt Nam (figure / figcaption).
-- `ex17/`: Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation)
+- `ex17/`: Form Validation
 
 ## 3. Technologies
 
