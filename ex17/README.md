@@ -39,6 +39,3 @@ Môn học: CSE122 - Phát triển Web
 
 ## 7. Contact
 GitHub: https://github.com/hoanglchi07-prog/cse122-2551260991
-
-## 8. Screenshots
-![Giao diện biểu mẫu đăng ký ex17](images/screenshot.png)
