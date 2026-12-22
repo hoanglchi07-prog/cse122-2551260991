@@ -1,0 +1,19 @@
+:root {
+    color-scheme: light;
+
+    --color-primary: #1565C0;
+    --color-danger: #C62828;
+    --color-button: #607D8B;
+    --color-button-hover: #455A64;
+    --color-white: #FFFFFF;
+    --color-black: #000000;
+    --color-border: #CCCCCC;
+    --color-background: rgba(255, 255, 255, 0.94);
+    --color-shadow: rgba(0, 0, 0, 0.15);
+
+    --font-family: Arial, "Segoe UI", Roboto, sans-serif;
+
+    --radius-small: 6px;
+    --radius-medium: 8px;
+    --radius-large: 10px;
+}
