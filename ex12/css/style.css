@@ -17,3 +17,36 @@
     --radius-medium: 8px;
     --radius-large: 10px;
 }
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 30px 15px;
+    font-family: var(--font-family);
+    background-image: url("../images/Nen.gif");
+    background-repeat: repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.calendar-container {
+    width: 420px;
+    max-width: 100%;
+    padding: 28px;
+    background-color: var(--color-background);
+    border-radius: var(--radius-large);
+    box-shadow: 0 8px 25px var(--color-shadow);
+}
+
+.calendar-card {
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-large);
+    background-color: var(--color-white);
+    padding: 22px 15px;
+    text-align: center;
+}
