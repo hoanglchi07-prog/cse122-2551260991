@@ -115,3 +115,54 @@ body {
     text-align: center;
     font-size: 16px;
 }
+
+#calendar-form button {
+    width: 68px;
+    min-height: 58px;
+    margin-left: 15px;
+    border: none;
+    border-radius: var(--radius-small);
+    background-color: var(--color-button);
+    color: var(--color-white);
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#calendar-form button:hover {
+    background-color: var(--color-button-hover);
+}
+
+#calendar-form button:focus-visible,
+.input-group input:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+}
+
+@media (max-width: 550px) {
+    .calendar-container {
+        padding: 15px;
+    }
+
+    #calendar-form {
+        flex-wrap: wrap;
+    }
+
+    .input-group input {
+        width: 75px;
+    }
+
+    #calendar-form button {
+        margin-left: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
