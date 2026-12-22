@@ -22,3 +22,32 @@ function updateGreeting() {
         greeting.textContent = "Chào buổi tối!";
     }
 }
+
+function updateCalendar(day, month, year) {
+    const selectedDate = new Date(0);
+    selectedDate.setHours(12, 0, 0, 0);
+    selectedDate.setFullYear(year, month - 1, day);
+
+    const isValidDate =
+        selectedDate.getFullYear() === year &&
+        selectedDate.getMonth() === month - 1 &&
+        selectedDate.getDate() === day;
+
+    if (!isValidDate) {
+        alert("Ngày, tháng, năm không hợp lệ!");
+        return false;
+    }
+
+    let weekday = new Intl.DateTimeFormat("vi-VN", {
+        weekday: "long"
+    }).format(selectedDate);
+
+    weekday = weekday.charAt(0).toUpperCase() + weekday.slice(1);
+
+    displayYear.textContent = year;
+    displayMonth.textContent = "Tháng " + month;
+    displayDay.textContent = day;
+    displayWeekday.textContent = weekday;
+
+    return true;
+}
