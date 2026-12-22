@@ -50,3 +50,29 @@ body {
     padding: 22px 15px;
     text-align: center;
 }
+
+.year {
+    color: var(--color-danger);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.month {
+    color: var(--color-primary);
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 2px;
+}
+
+.day {
+    color: var(--color-danger);
+    font-size: 52px;
+    font-weight: bold;
+    margin: 12px 0 0;
+}
+
+.weekday {
+    color: var(--color-primary);
+    font-size: 18px;
+    font-weight: bold;
+}
