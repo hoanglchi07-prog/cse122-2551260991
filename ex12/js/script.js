@@ -51,3 +51,34 @@ function updateCalendar(day, month, year) {
 
     return true;
 }
+
+calendarForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const day = Number(inputDay.value);
+    const month = Number(inputMonth.value);
+    const year = Number(inputYear.value);
+
+    if (
+        inputDay.value === "" ||
+        inputMonth.value === "" ||
+        inputYear.value === "" ||
+        !Number.isInteger(day) ||
+        !Number.isInteger(month) ||
+        !Number.isInteger(year) ||
+        day < 1 ||
+        day > 31 ||
+        month < 1 ||
+        month > 12 ||
+        year < 1
+    ) {
+        alert("Vui lòng nhập ngày, tháng, năm hợp lệ!");
+        return;
+    }
+
+    updateCalendar(day, month, year);
+});
+
+updateGreeting();
+
+updateCalendar(24, 12, 2026);
