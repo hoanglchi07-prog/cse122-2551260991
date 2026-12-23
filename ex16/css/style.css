@@ -124,3 +124,45 @@ li {
 .todo-checkbox:checked {
     background: var(--color-primary);
 }
+
+.todo-checkbox:focus-visible,
+.todo-name:focus-visible,
+button:focus-visible,
+.todo-form input:focus-visible {
+    outline: 3px solid #A78BFA;
+    outline-offset: 3px;
+}
+
+.todo-name {
+    flex: 1;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+li.done .todo-name {
+    color: var(--color-completed);
+    text-decoration: line-through;
+}
+
+.delete-button {
+    padding: 5px 12px;
+    background: var(--color-delete);
+    color: var(--color-delete-text);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.delete-button:hover {
+    background: var(--color-delete-hover);
+}
+
+.todo-footer {
+    padding: 18px 24px;
+    color: var(--color-muted);
+    font-size: 14px;
+}
+
+.todo-footer p {
+    margin: 0;
+}
