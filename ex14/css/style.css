@@ -39,3 +39,20 @@ header h1 {
     font-size: 24px;
     margin: 0;
 }
+
+.introduction {
+    color: var(--color-introduction);
+    font-style: italic;
+    text-align: center;
+    padding: 14px 24px;
+    margin: 0;
+    border-bottom: 1px solid var(--color-border);
+    line-height: 1.6;
+}
+
+.wonder-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    padding: 20px 24px;
+}
