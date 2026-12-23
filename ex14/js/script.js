@@ -42,3 +42,28 @@ const wonders = [
         description: "Hệ thống hang động kỳ vĩ, Di sản thiên nhiên thế giới."
     }
 ];
+
+const wonderList = document.getElementById("wonder-list");
+
+wonders.forEach(function(wonder, index) {
+    const wonderCard = document.createElement("article");
+
+    wonderCard.className = "card";
+
+    wonderCard.innerHTML = `
+        <img
+            src="${wonder.image}"
+            alt="${wonder.name}"
+            width="${wonder.width}"
+            height="${wonder.height}"
+            loading="lazy"
+        >
+
+        <div class="card-content">
+            <h2>${index + 1}. ${wonder.name}</h2>
+            <p>${wonder.description}</p>
+        </div>
+    `;
+
+    wonderList.appendChild(wonderCard);
+});
