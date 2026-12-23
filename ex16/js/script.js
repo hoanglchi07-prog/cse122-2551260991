@@ -56,3 +56,23 @@ function updateTodoItem(item) {
     name.setAttribute("role", "checkbox");
     name.setAttribute("aria-checked", checkbox.checked);
 }
+
+form.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const name = input.value.trim();
+
+    if (name === "") {
+        input.setCustomValidity("Vui lòng nhập tên công việc!");
+        input.reportValidity();
+        input.setCustomValidity("");
+        input.focus();
+        return;
+    }
+
+    createTodoItem(name);
+    input.value = "";
+    input.focus();
+
+    updateStats();
+});
