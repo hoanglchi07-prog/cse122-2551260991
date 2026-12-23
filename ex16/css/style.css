@@ -16,3 +16,25 @@
 
     --shadow-card: 0 14px 34px rgba(0, 0, 0, 0.1);
 }
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 15px;
+    background: var(--color-page);
+    color: var(--color-text);
+    font-family: Arial, "Segoe UI", Roboto, sans-serif;
+}
+
+.todo-app {
+    width: 600px;
+    max-width: 100%;
+    margin: 0 auto;
+    background: var(--color-background);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow-card);
+}
