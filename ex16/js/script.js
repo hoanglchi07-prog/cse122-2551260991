@@ -76,3 +76,31 @@ form.addEventListener("submit", function(event) {
 
     updateStats();
 });
+
+todoList.addEventListener("click", function(event) {
+    const target = event.target;
+    const item = target.closest("li");
+
+    if (!item) {
+        return;
+    }
+
+    if (target.classList.contains("delete-button")) {
+        item.remove();
+        updateStats();
+        return;
+    }
+
+    if (target.classList.contains("todo-name")) {
+        const checkbox = item.querySelector(".todo-checkbox");
+        checkbox.checked = !checkbox.checked;
+        updateTodoItem(item);
+        updateStats();
+        return;
+    }
+
+    if (target.classList.contains("todo-checkbox")) {
+        updateTodoItem(item);
+        updateStats();
+    }
+});
