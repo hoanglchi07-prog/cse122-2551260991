@@ -90,3 +90,37 @@ header p {
     background: var(--color-primary-hover);
 }
 
+ul {
+    margin: 0;
+    padding: 0 24px;
+    list-style: none;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 0;
+    border-bottom: 1px dashed var(--color-border-light);
+}
+
+.todo-checkbox {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    border: 2px solid var(--color-primary);
+    border-radius: 6px;
+    background: var(--color-background);
+    cursor: pointer;
+    position: relative;
+}
+
+.todo-checkbox:checked {
+    background: var(--color-primary);
+}
+
+.todo-checkbox:checked {
+    background: var(--color-primary);
+}
