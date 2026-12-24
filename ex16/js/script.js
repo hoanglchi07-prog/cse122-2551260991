@@ -104,3 +104,23 @@ todoList.addEventListener("click", function(event) {
         updateStats();
     }
 });
+
+todoList.addEventListener("keydown", function(event) {
+    const target = event.target;
+
+    if (!target.classList.contains("todo-name")) {
+        return;
+    }
+
+    if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+
+        const item = target.closest("li");
+        const checkbox = item.querySelector(".todo-checkbox");
+
+        checkbox.checked = !checkbox.checked;
+
+        updateTodoItem(item);
+        updateStats();
+    }
+});
