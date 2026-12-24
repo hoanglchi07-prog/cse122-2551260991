@@ -124,3 +124,9 @@ todoList.addEventListener("keydown", function(event) {
         updateStats();
     }
 });
+
+todoList.querySelectorAll("li").forEach(function(item) {
+    updateTodoItem(item);
+});
+
+updateStats();
