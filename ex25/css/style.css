@@ -1,0 +1,16 @@
+:root {
+    --color-primary: #0d6efd;
+    --color-text: #212529;
+    --color-muted: #6c757d;
+    --color-page: #f4f6f9;
+    --color-white: #ffffff;
+    --color-black: #000000;
+
+    --radius-card: 0.75rem;
+    --spacing-section: 2rem;
+}
+
+body {
+    background-color: var(--color-page);
+    color: var(--color-text);
+}
