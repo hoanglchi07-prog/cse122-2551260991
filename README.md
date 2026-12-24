@@ -22,7 +22,9 @@ Mỗi bài tập được lưu trong một thư mục riêng:
 - `ex10/`: Trang Biểu mẫu liên hệ khách hàng.
 - `ex11/`: Thư viện ảnh danh thắng Việt Nam (figure / figcaption).
 - `ex12/`: Ứng dụng In lịch
+- `ex16/`: Danh sách việc cần làm
 - `ex17/`: Form Validation
+- `ex25/`: Trang du lịch với Navbar &amp; Grid
 
 ## 3. Technologies
 
