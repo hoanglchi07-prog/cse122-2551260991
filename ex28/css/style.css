@@ -77,3 +77,32 @@ h1 {
     margin: 0;
     font-size: 14px;
 }
+
+.carousel-item .position-absolute {
+    min-width: 190px;
+    max-width: 85%;
+    padding: 8px 20px;
+    background-color: rgba(0, 0, 0, 0.55);
+    color: var(--white-color);
+}
+
+.caption-box {
+    bottom: 48px !important;
+    z-index: 2;
+}
+
+.carousel-overlay-controls {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    left: 12px;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    pointer-events: none;
+}
+
+.carousel-overlay-controls button {
+    pointer-events: auto;
+}
