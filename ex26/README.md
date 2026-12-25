@@ -18,6 +18,7 @@ ex26/
 │   └── screenshot.png
 └── js/
     └── script.js
+```
 
 ## 3. Technologies
 - HTML5
