@@ -25,12 +25,14 @@ Mỗi bài tập được lưu trong một thư mục riêng:
 - `ex16/`: Danh sách việc cần làm
 - `ex17/`: Form Validation
 - `ex25/`: Trang du lịch với Navbar &amp; Grid
+- `ex16/`: Form đăng ký CLB Lập trình Web với Bootstrap
 
 ## 3. Technologies
 
 - HTML5
 - CSS3
 - JavaScript
+- Bootstrap 6
 
 ## 4. Installation
 
