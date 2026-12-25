@@ -127,3 +127,57 @@ textarea.form-control {
     align-items: center;
     gap: 6px;
 }
+
+.form-field:has(input[type="radio"]) {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.form-group .form-field label,
+.form-field:has(input[type="radio"]) label,
+.check + label,
+.form-check-label {
+    margin-bottom: 0;
+    color: var(--text-color);
+    font-size: 15px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.btn-solid {
+    display: inline-block;
+    padding: 9px 16px;
+    border: none;
+    border-radius: var(--button-radius);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+        background-color var(--transition-speed),
+        transform var(--transition-speed),
+        box-shadow var(--transition-speed);
+}
+
+.theme-secondary {
+    background-color: var(--secondary-color);
+    color: var(--text-secondary);
+}
+
+.theme-secondary:hover {
+    background-color: var(--secondary-hover);
+}
+
+.theme-success {
+    background-color: var(--success-color);
+    color: var(--white);
+}
+
+button.theme-success:hover {
+    background-color: var(--success-dark);
+}
+
+.btn-solid:active {
+    transform: translateY(1px);
+}
