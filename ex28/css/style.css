@@ -1,0 +1,11 @@
+:root {
+    color-scheme: light;
+
+    --primary-color: #0875C9;
+    --primary-dark: #075A9E;
+    --background-color: #F3F5F7;
+    --text-color: #333333;
+    --border-color: #D9DEE5;
+    --white-color: #FFFFFF;
+    --shadow-color: rgba(0, 0, 0, 0.12);
+}
