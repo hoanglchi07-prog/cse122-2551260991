@@ -26,6 +26,7 @@ Mỗi bài tập được lưu trong một thư mục riêng:
 - `ex17/`: Form Validation
 - `ex25/`: Trang du lịch với Navbar &amp; Grid
 - `ex26/`: Form đăng ký CLB Lập trình Web với Bootstrap
+- `ex27/`: Danh lam thắng cảnh
 
 ## 3. Technologies
 
