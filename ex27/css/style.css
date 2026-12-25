@@ -225,3 +225,49 @@ body {
     font-size: 18px;
     font-weight: 600;
 }
+
+.dialog-body {
+    padding: 20px 16px;
+    color: var(--text-color);
+    font-size: 14px;
+    line-height: 1.6;
+    overflow-wrap: break-word;
+}
+
+.dialog-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 8px;
+    padding: 12px 16px;
+    border-top: 1px solid var(--border-color);
+}
+
+@media (max-width: 576px) {
+    .tourism-section h2 {
+        font-size: 21px;
+    }
+
+    .tourism-section .card-img-top {
+        height: 175px;
+    }
+
+    .dialog-title {
+        font-size: 16px;
+    }
+
+    .dialog-body {
+        padding: 16px 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
