@@ -9,3 +9,41 @@
     --white-color: #FFFFFF;
     --shadow-color: rgba(0, 0, 0, 0.12);
 }
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: Arial, "Segoe UI", sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.bg-1 {
+    background-color: var(--background-color);
+}
+
+.container {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 24px 16px;
+}
+
+.fg-primary {
+    color: var(--primary-color);
+}
+
+.fg-white {
+    color: var(--white-color);
+}
+
+h1 {
+    margin: 0 0 24px;
+    font-size: 28px;
+}
