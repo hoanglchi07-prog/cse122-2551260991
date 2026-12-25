@@ -124,3 +124,53 @@ body {
     outline: 3px solid var(--focus-color);
     outline-offset: 3px;
 }
+
+.accordion-section {
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.accordion.theme-primary {
+    width: 100%;
+    background-color: var(--surface-color);
+    color: var(--text-color);
+}
+
+.accordion.theme-primary .accordion-item {
+    border-bottom: 1px solid var(--border-color);
+    color: var(--text-color);
+}
+
+.accordion.theme-primary .accordion-item:last-child {
+    border-bottom: none;
+}
+
+.accordion.theme-primary .accordion-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 12px;
+    background-color: var(--surface-color);
+    color: var(--text-color);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+}
+
+.accordion.theme-primary .accordion-header::-webkit-details-marker {
+    display: none;
+}
+
+.accordion.theme-primary .accordion-header:hover {
+    background-color: var(--background-color);
+}
+
+.accordion.theme-primary .accordion-item[open] .accordion-header {
+    background-color: var(--info-background);
+    color: #084298;
+}
