@@ -55,3 +55,8 @@ form.addEventListener("submit", function (event) {
     result.textContent = registrationInfo.join(" | ");
     result.classList.remove("d-none");
 });
+
+form.addEventListener("reset", function () {
+    result.classList.add("d-none");
+    result.textContent = "";
+});
