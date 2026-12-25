@@ -106,3 +106,28 @@ h1 {
 .carousel-overlay-controls button {
     pointer-events: auto;
 }
+
+.btn-icon {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 6px;
+    background-color: rgba(255, 255, 255, 0.9);
+    cursor: pointer;
+}
+
+.btn-icon:hover {
+    background-color: var(--white-color);
+}
+
+.carousel-icon-prev,
+.carousel-icon-next {
+    width: 10px;
+    height: 10px;
+    display: block;
+    border-color: #333333;
+    border-style: solid;
+}
