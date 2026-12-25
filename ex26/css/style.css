@@ -181,3 +181,43 @@ button.theme-success:hover {
 .btn-solid:active {
     transform: translateY(1px);
 }
+
+.btn-solid:focus-visible,
+.radio:focus-visible,
+.check:focus-visible {
+    outline: 3px solid var(--focus-color);
+    outline-offset: 3px;
+}
+
+.alert.theme-success {
+    padding: 14px 16px;
+    border: 1px solid var(--success-border);
+    border-radius: var(--input-radius);
+    background-color: var(--success-light);
+    color: var(--success-text);
+    line-height: 1.6;
+}
+
+@media (max-width: 767px) {
+    body {
+        padding: 16px 0;
+    }
+
+    .club-card {
+        margin-top: 8px;
+    }
+
+    .club-card .card-body {
+        padding: 18px;
+    }
+
+    .form-group .d-flex {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .btn-solid {
+        margin-top: 5px;
+    }
+}
