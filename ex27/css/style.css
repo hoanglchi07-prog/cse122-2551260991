@@ -87,3 +87,40 @@ body {
     font-size: 14px;
     line-height: 1.5;
 }
+
+.btn-solid {
+    display: inline-block;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 13.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, opacity 0.2s ease;
+}
+
+.btn-solid.theme-danger {
+    background-color: var(--danger-color);
+    color: #FFFFFF;
+}
+
+.btn-solid.theme-danger:hover {
+    background-color: var(--danger-hover);
+}
+
+.btn-solid.theme-secondary {
+    background-color: var(--secondary-color);
+    color: #FFFFFF;
+}
+
+.btn-solid.theme-secondary:hover {
+    opacity: 0.85;
+}
+
+.btn-solid:focus-visible,
+.btn-close:focus-visible,
+.accordion-header:focus-visible {
+    outline: 3px solid var(--focus-color);
+    outline-offset: 3px;
+}
