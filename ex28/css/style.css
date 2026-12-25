@@ -209,3 +209,68 @@ h1 {
     color: var(--text-color);
     line-height: 1.7;
 }
+
+@media (max-width: 600px) {
+    .container {
+        padding: 18px 12px;
+    }
+
+    h1 {
+        margin-bottom: 18px;
+        font-size: 24px;
+    }
+
+    .carousel-item img {
+        height: 260px;
+    }
+
+    .carousel-item h5 {
+        font-size: 14px;
+    }
+
+    .carousel-item p {
+        font-size: 12px;
+    }
+
+    .carousel-item .position-absolute {
+        min-width: 160px;
+        padding: 6px 12px;
+    }
+
+    .carousel-overlay-controls {
+        right: 8px;
+        bottom: 8px;
+        left: 8px;
+    }
+
+    .btn-icon {
+        width: 32px;
+        height: 32px;
+    }
+
+    .tab-content {
+        padding: 14px;
+    }
+}
+
+@media (max-width: 360px) {
+    .carousel-item img {
+        height: 220px;
+    }
+
+    .nav-pills .nav-link {
+        padding: 6px 10px;
+        font-size: 13px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
