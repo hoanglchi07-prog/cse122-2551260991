@@ -163,3 +163,49 @@ h1 {
 .carousel-indicators button.active {
     background-color: var(--white-color);
 }
+
+.tabs-wrapper {
+    margin-top: 2.25rem;
+}
+
+.nav-pills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px;
+}
+
+.nav-pills .nav-link {
+    padding: 7px 14px;
+    border: none;
+    border-radius: 999px;
+    background-color: transparent;
+    color: #555555;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.nav-pills .nav-link:hover {
+    color: var(--primary-color);
+    background-color: #E5F1FC;
+}
+
+.nav-pills .nav-link.active {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+.tab-content {
+    min-height: 76px;
+    padding: 16px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background-color: var(--white-color);
+    box-shadow: 0 2px 5px var(--shadow-color);
+}
+
+.tab-pane p {
+    margin: 0;
+    color: var(--text-color);
+    line-height: 1.7;
+}
