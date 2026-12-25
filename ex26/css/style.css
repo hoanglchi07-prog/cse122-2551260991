@@ -29,3 +29,47 @@
     --button-radius: 8px;
     --transition-speed: 0.2s;
 }
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--background-color);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 14px;
+    color: var(--text-color);
+}
+
+.club-card {
+    width: 100%;
+    max-width: 720px;
+    margin-top: 24px;
+    border: 1px solid var(--card-border-color);
+    border-radius: var(--card-radius);
+    overflow: hidden;
+    background-color: var(--white);
+    color: var(--text-color);
+}
+
+.club-card .card-header {
+    padding: 14px 20px;
+    background-color: var(--success-color);
+    color: var(--white);
+    font-size: 16px;
+}
+
+.club-card .card-body {
+    padding: 24px 26px;
+    color: var(--text-color);
+}
+
+.form-field {
+    min-width: 0;
+}
