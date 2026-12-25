@@ -221,3 +221,37 @@ button.theme-success:hover {
         margin-top: 5px;
     }
 }
+
+@media (max-width: 400px) {
+    .club-card .card-header {
+        padding: 12px 14px;
+        font-size: 14px;
+    }
+
+    .club-card .card-body {
+        padding: 16px;
+    }
+
+    .btn-solid {
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: var(--background-color);
+        color: var(--text-color);
+    }
+
+    .club-card,
+    .club-card .card-body {
+        background-color: var(--white);
+        color: var(--text-color);
+    }
+
+    .form-control {
+        background-color: var(--white);
+        color: var(--text-color);
+    }
+}
