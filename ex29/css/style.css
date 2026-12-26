@@ -98,3 +98,32 @@ body {
     outline: 3px solid rgba(13, 110, 253, 0.3);
     outline-offset: 2px;
 }
+
+@media (max-width: 575.98px) {
+    .container {
+        padding-right: 12px;
+        padding-left: 12px;
+    }
+
+    .card-body {
+        padding: 1rem;
+    }
+
+    .card-body header {
+        gap: 12px;
+    }
+
+    .card-body header h4 {
+        font-size: 15px;
+    }
+
+    .badge-lg {
+        font-size: 0.7rem;
+        padding: 0.45rem 0.65rem;
+    }
+
+    .pagination .page-link {
+        padding: 0.35rem 0.55rem;
+        font-size: 0.875rem;
+    }
+}
