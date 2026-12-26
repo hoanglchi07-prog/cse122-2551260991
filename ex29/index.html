@@ -211,3 +211,33 @@
             previousLink.tabIndex = previousDisabled ? -1 : 0;
             nextLink.tabIndex = nextDisabled ? -1 : 0;
         }
+
+        pagination.addEventListener("click", (event) => {
+            const link = event.target.closest("a[data-page]");
+
+            if (!link) {
+                return;
+            }
+
+            event.preventDefault();
+
+            if (link.getAttribute("aria-disabled") === "true") {
+                return;
+            }
+
+            const page = link.dataset.page;
+
+            if (page === "previous") {
+                updatePagination(currentPage - 1);
+            } else if (page === "next") {
+                updatePagination(currentPage + 1);
+            } else {
+                updatePagination(Number(page));
+            }
+        });
+
+        updatePagination(1);
+    </script>
+
+</body>
+</html>
