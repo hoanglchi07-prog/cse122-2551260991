@@ -75,3 +75,26 @@ body {
     font-weight: 600;
 }
 
+.pagination {
+    margin-top: 1rem;
+}
+
+.pagination .page-link {
+    color: #0D6EFD;
+    cursor: pointer;
+}
+
+.pagination .page-item.active .page-link {
+    color: #FFFFFF;
+}
+
+.pagination .page-item.disabled .page-link {
+    cursor: not-allowed;
+}
+
+.pagination .page-link:focus-visible {
+    position: relative;
+    z-index: 2;
+    outline: 3px solid rgba(13, 110, 253, 0.3);
+    outline-offset: 2px;
+}
