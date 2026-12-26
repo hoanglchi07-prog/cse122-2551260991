@@ -27,6 +27,7 @@ Mỗi bài tập được lưu trong một thư mục riêng:
 - `ex25/`: Trang du lịch với Navbar &amp; Grid
 - `ex26/`: Form đăng ký CLB Lập trình Web với Bootstrap
 - `ex27/`: Danh lam thắng cảnh
+- `ex28/`: Trình chiếu ảnh Carousel & Tabs
 
 ## 3. Technologies
 
