@@ -28,6 +28,7 @@ Mỗi bài tập được lưu trong một thư mục riêng:
 - `ex26/`: Form đăng ký CLB Lập trình Web với Bootstrap
 - `ex27/`: Danh lam thắng cảnh
 - `ex28/`: Trình chiếu ảnh Carousel & Tabs
+- `ex29/`: Bảng kết quả học tập
 
 ## 3. Technologies
 
