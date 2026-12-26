@@ -46,3 +46,32 @@ body {
     width: 100%;
     overflow-x: auto;
 }
+
+.table {
+    width: 100%;
+    min-width: var(--table-min-width);
+    margin-bottom: 1.5rem;
+    vertical-align: middle;
+}
+
+.table th,
+.table td {
+    padding: 0.5rem 0.65rem;
+    white-space: nowrap;
+}
+
+.table thead th {
+    font-weight: 600;
+}
+
+.table tbody td {
+    color: #343A40;
+}
+
+.table .badge {
+    padding: 0.35em 0.65em;
+    border-radius: 50rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
