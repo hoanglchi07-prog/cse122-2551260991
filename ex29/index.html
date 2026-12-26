@@ -158,3 +158,56 @@
         const pageItems = pagination.querySelectorAll(
             ".page-item a[data-page]"
         );
+
+        let currentPage = 1;
+
+        function updatePagination(page) {
+            currentPage = Math.max(1, Math.min(3, page));
+
+            pageItems.forEach((link) => {
+                const pageItem = link.closest(".page-item");
+                const pageNumber = Number(link.dataset.page);
+
+                if (pageNumber === currentPage) {
+                    pageItem.classList.add("active");
+                    link.setAttribute("aria-current", "page");
+                } else if (!Number.isNaN(pageNumber)) {
+                    pageItem.classList.remove("active");
+                    link.removeAttribute("aria-current");
+                }
+            });
+
+            const previousLink = pagination.querySelector(
+                '[data-page="previous"]'
+            );
+
+            const nextLink = pagination.querySelector(
+                '[data-page="next"]'
+            );
+
+            const previousDisabled = currentPage === 1;
+            const nextDisabled = currentPage === 3;
+
+            previousLink.closest(".page-item").classList.toggle(
+                "disabled",
+                previousDisabled
+            );
+
+            nextLink.closest(".page-item").classList.toggle(
+                "disabled",
+                nextDisabled
+            );
+
+            previousLink.setAttribute(
+                "aria-disabled",
+                String(previousDisabled)
+            );
+
+            nextLink.setAttribute(
+                "aria-disabled",
+                String(nextDisabled)
+            );
+
+            previousLink.tabIndex = previousDisabled ? -1 : 0;
+            nextLink.tabIndex = nextDisabled ? -1 : 0;
+        }
