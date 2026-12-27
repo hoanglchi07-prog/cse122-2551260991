@@ -21,3 +21,14 @@ body {
     color: var(--color-text);
     font-family: Arial, "Segoe UI", Roboto, sans-serif;
 }
+
+.portal {
+    display: grid;
+    grid-template-columns: 200px minmax(0, 1fr) 100px;
+    grid-template-areas:
+        "banner banner banner"
+        "menu main qc";
+    max-width: 1200px;
+    min-height: 390px;
+    margin: 0 auto;
+}
