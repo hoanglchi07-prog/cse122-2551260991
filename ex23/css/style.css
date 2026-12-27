@@ -28,3 +28,18 @@ body {
     color: var(--color-text);
     padding: 24px;
 }
+
+.gallery-page {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.gallery-section {
+    width: 100%;
+}
+
+.gallery-header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
