@@ -276,3 +276,31 @@ main .row.g-5 .card-body {
     font-size: 14px;
     font-weight: 600;
 }
+
+.list-group {
+    margin: 0;
+    padding-left: 0;
+    list-style: none;
+}
+
+.list-group-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    min-height: 36px;
+    padding: 9px 16px;
+    border-bottom: 1px solid var(--color-border);
+    background-color: var(--color-white) !important;
+    color: var(--color-text) !important;
+    font-size: 13px;
+}
+
+.list-group-item span:first-child {
+    color: var(--color-text) !important;
+    opacity: 1 !important;
+}
+
+.list-group-item:last-child {
+    border-bottom: 0;
+}
