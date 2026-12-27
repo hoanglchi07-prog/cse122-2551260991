@@ -50,3 +50,22 @@ body {
     filter: grayscale(1);
     transition: filter 0.45s ease, transform 0.45s ease;
 }
+
+.art-title {
+    margin: 8px 0 0;
+    background: linear-gradient(
+        90deg,
+        #a88420,
+        #fff0a6,
+        #c9a227,
+        #fff0a6,
+        #a88420
+    );
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    font-size: 23px;
+    font-style: italic;
+    font-weight: 500;
+    text-align: center;
+}
