@@ -71,3 +71,21 @@
             />
         </filter>
     </svg>
+
+     <script type="module">
+        const image = document.querySelector("#rose-image");
+        const buttons = document.querySelectorAll(".effect-button");
+
+        const effects = {
+            gray: "grayscale(1)",
+            xray: "grayscale(1) invert(1)",
+            invert: "invert(1)",
+            glow: "brightness(1.2) saturate(1.4) drop-shadow(0 0 12px #ffd700)",
+            shadow: "drop-shadow(5px 5px 6px #777)",
+            "bold-shadow": "drop-shadow(7px 7px 3px #000)",
+            "drop-shadow": "drop-shadow(0 0 12px #e7b700)",
+            blur: "blur(3px)",
+            wave: "url(#wave)",
+            mask: "url(#mask)",
+            alpha: "opacity(0.45)"
+        };
