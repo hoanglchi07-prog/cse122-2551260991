@@ -121,3 +121,10 @@ body {
     outline: 3px solid #2563eb;
     outline-offset: 4px;
 }
+
+@media (hover: none) {
+    .gallery-overlay span {
+        max-height: 3em;
+        opacity: 1;
+    }
+}
