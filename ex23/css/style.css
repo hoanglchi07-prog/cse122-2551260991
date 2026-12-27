@@ -82,3 +82,31 @@ body {
 .gallery-item:focus-visible img {
     transform: scale(1.12);
 }
+
+.gallery-overlay {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 10px 14px;
+    color: var(--color-caption);
+    background: linear-gradient(
+        to top,
+        var(--color-overlay-end),
+        var(--color-overlay-start)
+    );
+    pointer-events: none;
+}
+
+.gallery-overlay strong {
+    display: block;
+    font-size: 0.95rem;
+}
+
+.gallery-overlay span {
+    display: block;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    font-size: 0.8rem;
+    line-height: 1.5;
+    transition: max-height var(--transition), opacity var(--transition);
+}
