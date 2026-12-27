@@ -172,3 +172,31 @@ main header h3 {
     background-color: #0b5ed7;
     color: var(--color-white);
 }
+
+.btn-solid:focus-visible {
+    outline: 3px solid #8bbcff;
+    outline-offset: 3px;
+}
+
+main .row.g-5 {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    min-height: 0;
+    margin: 0 0 24px;
+}
+
+main .row.g-5 > div,
+main .row.g-5 > .md\:col-3 {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 0;
+}
+
+.card {
+    overflow: hidden;
+    border-radius: var(--radius-card);
+    background-color: var(--color-white);
+    color: var(--color-text);
+}
