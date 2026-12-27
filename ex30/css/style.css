@@ -148,3 +148,27 @@ main header h3 {
     line-height: 1.4;
     color: var(--color-text);
 }
+
+.btn-solid {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px 12px;
+    border: 0;
+    border-radius: 6px;
+    color: var(--color-white);
+    font-size: 12px;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.theme-primary {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+.btn-solid.theme-primary:hover {
+    background-color: #0b5ed7;
+    color: var(--color-white);
+}
