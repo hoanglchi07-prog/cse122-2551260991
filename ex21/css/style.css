@@ -1,0 +1,15 @@
+:root {
+    color-scheme: light;
+
+    --color-primary: #C62828;
+    --color-menu-end: #8E0000;
+    --color-heading: #B52B35;
+    --color-text: #222222;
+    --color-border: #E5E5E5;
+    --color-background: #FFFFFF;
+    --color-topic: #FFE082;
+}
+
+* {
+    box-sizing: border-box;
+}
