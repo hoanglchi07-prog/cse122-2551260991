@@ -72,3 +72,8 @@ body {
 .box p:last-child {
     margin-bottom: 0;
 }
+
+.keyword {
+    color: var(--color-keyword);
+    font-weight: bold;
+}
