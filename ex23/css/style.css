@@ -110,3 +110,14 @@ body {
     line-height: 1.5;
     transition: max-height var(--transition), opacity var(--transition);
 }
+
+.gallery-item:hover .gallery-overlay span,
+.gallery-item:focus-visible .gallery-overlay span {
+    max-height: 3em;
+    opacity: 1;
+}
+
+.gallery-item:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 4px;
+}
