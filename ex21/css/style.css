@@ -110,3 +110,20 @@ body {
     content: " •";
     margin-left: 8px;
 }
+
+.welcome {
+    margin-top: 12px;
+    padding: 18px 12px;
+    border: 1px solid var(--color-border);
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+.welcome p {
+    margin: 0;
+}
+
+.welcome-text {
+    margin-top: 12px;
+    text-align: center;
+}
