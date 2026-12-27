@@ -370,3 +370,21 @@ main .row.g-5 .card-body {
     }
 }
 
+@media (max-width: 480px) {
+    .chapter-list .list-group-item {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .chapter-list .badge {
+        font-size: 12px;
+    }
+
+    .card-body {
+        padding: 14px;
+    }
+
+    main .row\.g-5 {
+        grid-template-columns: 1fr;
+    }
+}
