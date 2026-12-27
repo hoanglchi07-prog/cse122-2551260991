@@ -48,3 +48,16 @@ body {
     font-weight: 600;
     line-height: 1.4;
 }
+
+.article-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: var(--gap);
+    align-items: start;
+}
+
+.article-content p {
+    margin-top: 0;
+    margin-bottom: 16px;
+    text-align: justify;
+}
