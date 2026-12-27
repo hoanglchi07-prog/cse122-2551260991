@@ -245,3 +245,34 @@ main .row.g-5 .card-body {
     border-radius: 20px;
     background-color: #eeeeee;
 }
+
+.progress-bar {
+    height: 100%;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.progress-bar.theme-primary {
+    background-color: var(--color-primary);
+}
+
+.progress-bar.theme-success {
+    background-color: var(--color-success);
+}
+
+.progress-bar.theme-warning {
+    background-color: var(--color-warning);
+}
+
+.progress-bar.theme-danger {
+    background-color: var(--color-danger);
+}
+
+.card-header {
+    padding: 13px 16px;
+    border-bottom: 1px solid var(--color-border);
+    background-color: var(--color-white);
+    color: var(--color-text) !important;
+    font-size: 14px;
+    font-weight: 600;
+}
