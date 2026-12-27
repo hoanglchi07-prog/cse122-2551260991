@@ -80,3 +80,22 @@ body.toi {
     box-shadow: 0 1px 3px var(--bong);
     transition: transform 0.4s ease;
 }
+
+body.toi .cong-gat {
+    background: var(--nhan);
+}
+
+body.toi .nut-truot {
+    transform: translateX(32px);
+}
+
+.cong-gat:focus-visible {
+    outline: 3px solid var(--nhan);
+    outline-offset: 3px;
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
