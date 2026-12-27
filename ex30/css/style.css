@@ -31,3 +31,35 @@ body {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 14px;
 }
+
+.bg-1 {
+    background-color: var(--color-page);
+}
+
+.fg-white {
+    color: var(--color-white);
+}
+
+.fg-3 {
+    color: var(--color-muted);
+}
+
+.fg-primary {
+    color: var(--color-primary);
+}
+
+.fg-success {
+    color: var(--color-success);
+}
+
+.fg-warning {
+    color: #a77b00;
+}
+
+.fg-danger {
+    color: var(--color-danger);
+}
+
+.fg-opacity-50 {
+    opacity: 0.5;
+}
