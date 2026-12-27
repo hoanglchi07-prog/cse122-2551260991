@@ -1,0 +1,15 @@
+:root {
+    color-scheme: light;
+
+    --nen: #ffffff;
+    --chu: #0f172a;
+    --the: #f1f5f9;
+    --vien: #e2e8f0;
+    --nhan: #2563eb;
+    --nut: #ffffff;
+    --bong: rgba(0, 0, 0, 0.2);
+}
+
+* {
+    box-sizing: border-box;
+}
