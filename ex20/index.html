@@ -40,3 +40,21 @@
 
         </section>
     </main>
+
+    <svg class="svg-filters" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <filter id="wave">
+            <feTurbulence
+                type="fractalNoise"
+                baseFrequency="0.015 0.04"
+                numOctaves="2"
+                seed="4"
+                result="noise"
+            />
+            <feDisplacementMap
+                in="SourceGraphic"
+                in2="noise"
+                scale="12"
+                xChannelSelector="R"
+                yChannelSelector="G"
+            />
+        </filter>
