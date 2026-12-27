@@ -110,3 +110,20 @@ body {
     height: 0;
     overflow: hidden;
 }
+
+@media (max-width: 600px) {
+    .container {
+        margin: 24px auto;
+    }
+
+    .lab {
+        padding: 14px;
+    }
+
+    .effect-button {
+        padding: 7px 10px;
+        font-size: 13px;
+    }
+}
+
+
