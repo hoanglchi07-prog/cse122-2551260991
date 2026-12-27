@@ -89,3 +89,21 @@
             mask: "url(#mask)",
             alpha: "opacity(0.45)"
         };
+
+        function selectEffect(button) {
+            const effect = button.dataset.effect;
+
+            image.style.filter = effects[effect] || "none";
+
+            image.style.transform = {
+                fliph: "scaleX(-1)",
+                flipv: "scaleY(-1)"
+            }[effect] || "none";
+
+            buttons.forEach((item) => {
+                const selected = item === button;
+
+                item.classList.toggle("active", selected);
+                item.setAttribute("aria-pressed", String(selected));
+            });
+        }
