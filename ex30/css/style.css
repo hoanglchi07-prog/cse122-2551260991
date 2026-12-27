@@ -63,3 +63,30 @@ body {
 .fg-opacity-50 {
     opacity: 0.5;
 }
+
+.container-fluid,
+.row.g-0.min-vh-100 {
+    min-height: 100vh;
+}
+
+.row {
+    min-height: 0;
+}
+
+.sidebar {
+    width: var(--sidebar-width);
+    min-width: var(--sidebar-width);
+    flex: 0 0 var(--sidebar-width);
+    background-color: var(--color-sidebar);
+}
+
+.bg-inverse {
+    background-color: var(--color-sidebar);
+}
+
+.sidebar h5 {
+    margin-bottom: 0;
+    color: var(--color-white);
+    font-size: 16px;
+    letter-spacing: 0.2px;
+}
