@@ -90,3 +90,31 @@ body {
     font-size: 16px;
     letter-spacing: 0.2px;
 }
+
+.sidebar .nav {
+    padding-left: 0;
+    list-style: none;
+}
+
+.sidebar .nav-link {
+    display: flex;
+    align-items: center;
+    min-height: 38px;
+    padding: 9px 12px;
+    border-radius: 6px;
+    color: var(--color-white);
+    font-size: 13px;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.sidebar .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--color-white);
+}
+
+.sidebar .nav-link:focus-visible {
+    outline: 3px solid #8bbcff;
+    outline-offset: 2px;
+}
+
