@@ -108,3 +108,17 @@ body {
     margin-bottom: 5px;
     break-inside: avoid;
 }
+
+@media (max-width: 650px) {
+    body {
+        padding: 20px 14px;
+    }
+
+    .article-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .food-list {
+        columns: 1;
+    }
+}
