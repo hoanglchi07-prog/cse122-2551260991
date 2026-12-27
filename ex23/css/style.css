@@ -148,3 +148,15 @@ body {
         font-size: 1.4rem;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .gallery-item:hover img,
+    .gallery-item:focus-visible img {
+        transform: none;
+    }
+
+    .gallery-item img,
+    .gallery-overlay span {
+        transition: none;
+    }
+}
