@@ -49,3 +49,34 @@ body.toi {
     gap: 16px;
     margin-bottom: 16px;
 }
+
+.thanh-dau h1 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.cong-gat {
+    position: relative;
+    flex-shrink: 0;
+    width: 64px;
+    height: 32px;
+    padding: 4px;
+    border: none;
+    border-radius: 999px;
+    background: var(--vien);
+    cursor: pointer;
+    transition: background-color 0.4s ease;
+}
+
+.nut-truot {
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--nut);
+    box-shadow: 0 1px 3px var(--bong);
+    transition: transform 0.4s ease;
+}
