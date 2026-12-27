@@ -32,3 +32,23 @@ body {
     min-height: 390px;
     margin: 0 auto;
 }
+
+.banner {
+    grid-area: banner;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    min-height: 80px;
+    padding: 12px 15px;
+    background-color: var(--color-primary);
+    background-image: url("../images/Nen_banner.jpg");
+    background-position: center;
+    background-size: cover;
+    color: var(--color-background);
+}
+
+.logo {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
