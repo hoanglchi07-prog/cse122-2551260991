@@ -40,3 +40,13 @@ body {
     border-radius: 12px;
     background-color: #171d22;
 }
+
+.image-frame img {
+    display: block;
+    width: 100%;
+    max-width: 220px;
+    height: 150px;
+    object-fit: contain;
+    filter: grayscale(1);
+    transition: filter 0.45s ease, transform 0.45s ease;
+}
