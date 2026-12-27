@@ -200,3 +200,20 @@ main .row.g-5 > .md\:col-3 {
     background-color: var(--color-white);
     color: var(--color-text);
 }
+
+.card.shadow-sm {
+    box-shadow: var(--shadow-card);
+}
+
+.card.border-0 {
+    border: 0;
+}
+
+main .row.g-5 .card {
+    height: auto;
+    min-height: 0;
+}
+
+.card-body {
+    padding: 16px;
+}
