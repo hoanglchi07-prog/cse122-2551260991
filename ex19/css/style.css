@@ -34,3 +34,16 @@ body {
 .page__figure {
     margin: 0;
 }
+
+.page__figure img {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 6px 16px var(--color-img-shadow);
+}
+
+.page__content {
+    min-width: 0;
+}
