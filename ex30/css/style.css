@@ -332,3 +332,34 @@ main .row.g-5 .card-body {
     background-color: var(--color-warning);
     color: #332600;
 }
+
+@media (max-width: 767.98px) {
+    .sidebar {
+        width: 100%;
+        min-width: 100%;
+        flex: 0 0 100%;
+    }
+
+    .sidebar .nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        margin-top: 16px;
+    }
+
+    .sidebar .nav-link {
+        width: auto;
+    }
+
+    main.col,
+    .p-7 {
+        padding: 20px 16px;
+    }
+
+    main header {
+        flex-wrap: wrap;
+    }
+
+    main header h3 {
+        font-size: 19px;
+    }
+}
