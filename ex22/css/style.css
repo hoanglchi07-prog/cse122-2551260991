@@ -99,3 +99,20 @@ body.toi .nut-truot {
     flex-direction: column;
     gap: 10px;
 }
+
+.info-card {
+    padding: 14px 16px;
+    border: 1px solid var(--vien);
+    border-radius: 8px;
+    background: var(--the);
+    transition:
+        background-color 0.4s ease,
+        border-color 0.4s ease,
+        color 0.4s ease;
+}
+
+.info-card h2 {
+    margin: 0 0 8px;
+    color: var(--nhan);
+    font-size: 12px;
+}
