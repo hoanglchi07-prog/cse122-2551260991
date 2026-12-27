@@ -142,3 +142,55 @@ body {
     aspect-ratio: 1 / 1;
     object-fit: cover;
 }
+
+@media (max-width: 700px) {
+    body {
+        padding: 12px;
+    }
+
+    .portal {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "banner"
+            "menu"
+            "main"
+            "qc";
+    }
+
+    .banner {
+        gap: 15px;
+        min-height: 70px;
+    }
+
+    .banner h1 {
+        font-size: 18px;
+    }
+
+    .menu {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .menu a {
+        flex: 1 1 45%;
+    }
+
+    .main-content {
+        padding: 16px 8px;
+    }
+
+    .advertisements {
+        flex-direction: row;
+        justify-content: center;
+        align-items: flex-start;
+    }
+
+    .advertisement-image {
+        width: calc(50% - 6px);
+        max-width: 220px;
+        aspect-ratio: 1 / 1;
+    }
+}
+
+
+   
