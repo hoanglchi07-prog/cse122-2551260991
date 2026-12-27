@@ -13,3 +13,11 @@
 * {
     box-sizing: border-box;
 }
+
+body {
+    margin: 0;
+    padding: 32px;
+    background: var(--color-background);
+    color: var(--color-text);
+    font-family: Arial, "Segoe UI", Roboto, sans-serif;
+}
