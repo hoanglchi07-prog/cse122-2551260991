@@ -24,11 +24,13 @@ Mỗi bài tập được lưu trong một thư mục riêng:
 - `ex12/`: Ứng dụng In lịch
 - `ex16/`: Danh sách việc cần làm
 - `ex17/`: Form Validation
-- `ex25/`: Trang du lịch với Navbar &amp; Grid
+- `ex18/`: Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột
+- `ex25/`: Trang du lịch với Navbar & Grid
 - `ex26/`: Form đăng ký CLB Lập trình Web với Bootstrap
 - `ex27/`: Danh lam thắng cảnh
 - `ex28/`: Trình chiếu ảnh Carousel & Tabs
 - `ex29/`: Bảng kết quả học tập
+- `ex30/`: Bảng điều khiển quản trị Admin Dashboard
 
 ## 3. Technologies
 
