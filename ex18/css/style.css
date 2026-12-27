@@ -1,0 +1,15 @@
+:root {
+    color-scheme: light;
+
+    --color-bg: #ffffff;
+    --color-text: #222222;
+    --color-primary: #E65100;
+    --color-green: #2E7D32;
+    --color-green-bg: #EAF5FF;
+    --radius: 8px;
+    --gap: 24px;
+}
+
+* {
+    box-sizing: border-box;
+}
