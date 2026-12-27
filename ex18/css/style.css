@@ -61,3 +61,23 @@ body {
     margin-bottom: 16px;
     text-align: justify;
 }
+
+.article-content p:first-of-type::first-letter {
+    float: left;
+    margin-right: 5px;
+    color: var(--color-primary);
+    font-size: 3rem;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.article-image {
+    margin: 0;
+}
+
+.article-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius);
+}
