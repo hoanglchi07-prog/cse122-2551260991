@@ -118,3 +118,33 @@ body {
     outline-offset: 2px;
 }
 
+.sidebar .nav-link.active {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    opacity: 1;
+}
+
+main.col {
+    min-width: 0;
+    flex: 1 1 0;
+    padding: 28px;
+}
+
+.p-7 {
+    padding: 32px;
+}
+
+.mb-7 {
+    margin-bottom: 24px;
+}
+
+main header {
+    min-height: 24px;
+    gap: 16px;
+}
+
+main header h3 {
+    font-size: 21px;
+    line-height: 1.4;
+    color: var(--color-text);
+}
