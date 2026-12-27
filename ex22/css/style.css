@@ -116,3 +116,17 @@ body.toi .nut-truot {
     color: var(--nhan);
     font-size: 12px;
 }
+
+.info-card p {
+    margin: 0;
+    color: var(--chu);
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.status-text {
+    margin: 12px 0 0;
+    color: var(--chu);
+    font-size: 10px;
+    transition: color 0.4s ease;
+}
