@@ -18,3 +18,15 @@ function displayPair(tensElement, unitsElement, number, position) {
     displayDigit(tensElement, Math.floor(number / 10), `${position} hàng chục`);
     displayDigit(unitsElement, number % 10, `${position} hàng đơn vị`);
 }
+
+function getGreeting(hour) {
+    if (hour >= 5 && hour < 12) {
+        return "Chào buổi sáng!";
+    }
+
+    if (hour >= 12 && hour < 18) {
+        return "Chào buổi chiều!";
+    }
+
+    return "Chào buổi tối!";
+}
