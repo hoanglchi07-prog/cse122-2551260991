@@ -30,3 +30,20 @@ function getGreeting(hour) {
 
     return "Chào buổi tối!";
 }
+
+function updateClock() {
+    const now = new Date();
+
+    const hours = now.getHours();
+    const minutes = now.getMinutes();
+    const seconds = now.getSeconds();
+
+    displayPair(hourTens, hourUnits, hours, "Giờ");
+    displayPair(minuteTens, minuteUnits, minutes, "Phút");
+    displayPair(secondTens, secondUnits, seconds, "Giây");
+
+    greeting.textContent = getGreeting(hours);
+}
+
+updateClock();
+setInterval(updateClock, 1000);
