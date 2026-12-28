@@ -244,3 +244,39 @@ keypad.addEventListener("click", (event) => {
         showResult();
     }
 });
+
+document.addEventListener("keydown", (event) => {
+    const key = event.key;
+
+    const operatorMap = {
+        "*": "×",
+        "/": "÷",
+        "-": "−"
+    };
+
+    if (/^[0-9.]$/.test(key) || key === "+" || key === "%") {
+        appendValue(key);
+    } else if (operatorMap[key]) {
+        event.preventDefault();
+        appendValue(operatorMap[key]);
+    } else if (key === "(") {
+        appendValue(key);
+    } else if (key === ")") {
+        const openBrackets = (expression.match(/\(/g) || []).length;
+        const closeBrackets = (expression.match(/\)/g) || []).length;
+
+        if (openBrackets > closeBrackets && /[\d)%]$/.test(expression)) {
+            expression += ")";
+            updateDisplay();
+        }
+    } else if (key === "Enter" || key === "=") {
+        event.preventDefault();
+        showResult();
+    } else if (key === "Backspace") {
+        deleteLastCharacter();
+    } else if (key === "Escape" || key.toLowerCase() === "c") {
+        clearCalculator();
+    }
+});
+
+updateDisplay();
