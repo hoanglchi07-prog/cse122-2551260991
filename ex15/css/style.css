@@ -36,3 +36,14 @@ body {
     color: var(--text-primary);
     font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
 }
+
+.page-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.page-header h1 {
+    font-size: 1.75rem;
+    text-align: center;
+}
