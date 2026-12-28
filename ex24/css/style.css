@@ -204,4 +204,23 @@ body {
     background-color: var(--color-primary-hover);
 }
 
+@media (max-width: 768px) {
+    .pricing-page {
+        padding: 32px 20px;
+    }
+
+    .pricing-section {
+        padding: 24px 18px;
+    }
+
+    .pricing-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .plan.hot,
+    .plan.hot:hover {
+        transform: none;
+    }
+}
 
