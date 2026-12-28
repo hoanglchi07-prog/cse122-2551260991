@@ -131,3 +131,22 @@ body {
 .key-zero {
     grid-column: span 2;
 }
+
+@media (max-width: 400px) {
+    body {
+        padding: 16px 8px;
+    }
+
+    .calculator {
+        padding: 12px;
+    }
+
+    .key {
+        height: 48px;
+        font-size: 18px;
+    }
+
+    .result {
+        font-size: 28px;
+    }
+}
