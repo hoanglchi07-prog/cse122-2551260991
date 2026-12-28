@@ -22,13 +22,18 @@ Mỗi bài tập được lưu trong một thư mục riêng:
 - `ex10/`: Trang Biểu mẫu liên hệ khách hàng.
 - `ex11/`: Thư viện ảnh danh thắng Việt Nam (figure / figcaption).
 - `ex12/`: Ứng dụng In lịch
+- `ex13/`: Đồng hồ điện tử
+- `ex14/`: 6 kỳ quan thiên nhiên Việt Nam
+- `ex15/`: Máy tính bỏ túi
 - `ex16/`: Danh sách việc cần làm
 - `ex17/`: Form Validation
 - `ex18/`: Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột
 - `ex19/`: Mũi Né - Huyền bí và quyến rũ
 - `ex20/`: Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter
+- `ex21/`: Hệ thống bài tập Lập trình web
 - `ex22/`: Chuyển đổi giao diện Sáng/Tối
 - `ex23/`: Thư viện ảnh - Hiệu ứng Hover
+- `ex24/`: Bảng giá dịch vụ
 - `ex25/`: Trang du lịch với Navbar & Grid
 - `ex26/`: Form đăng ký CLB Lập trình Web với Bootstrap
 - `ex27/`: Danh lam thắng cảnh
