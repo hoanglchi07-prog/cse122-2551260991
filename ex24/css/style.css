@@ -151,4 +151,57 @@ body {
     list-style: none;
 }
 
+.plan-features li {
+    color: var(--color-muted);
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.plan-button {
+    display: block;
+    width: 100%;
+    margin-top: auto;
+    padding: 12px 10px;
+    border-radius: 7px;
+    background-color: var(--color-button);
+    color: var(--color-button-text);
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    transition:
+        background-color var(--transition),
+        color var(--transition);
+}
+
+.plan-button:hover {
+    background-color: var(--color-button-hover);
+}
+
+.plan-button:focus-visible {
+    outline: 3px solid #818cf8;
+    outline-offset: 3px;
+}
+
+.plan.hot {
+    position: relative;
+    z-index: 1;
+    border: 2px solid var(--color-primary);
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-primary);
+}
+
+.plan.hot:hover {
+    transform: translateY(-15px);
+}
+
+.plan.hot .plan-button {
+    background-color: var(--color-primary);
+    color: var(--color-card);
+}
+
+.plan.hot .plan-button:hover {
+    background-color: var(--color-primary-hover);
+}
+
 
