@@ -150,3 +150,19 @@ body {
         font-size: 28px;
     }
 }
+
+@media (min-width: 768px) {
+    .page-header h1 {
+        font-size: 2rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
