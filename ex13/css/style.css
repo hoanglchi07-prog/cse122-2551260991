@@ -66,3 +66,25 @@ body {
     width: var(--colon-width);
     height: var(--digit-height);
 }
+
+.greeting-panel {
+    margin: 24px auto 16px;
+    padding: 10px 24px;
+    max-width: 85%;
+    text-align: center;
+    background: var(--bg-card);
+    border-radius: var(--border-radius);
+}
+
+#greeting {
+    font-family: Arial, "Segoe UI", Roboto, sans-serif;
+    font-size: var(--greeting-size);
+    font-style: italic;
+    font-weight: bold;
+    color: var(--color-greeting);
+    line-height: 1.5;
+    letter-spacing: normal;
+    word-spacing: normal;
+    font-kerning: normal;
+    white-space: normal;
+}
