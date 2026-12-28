@@ -174,3 +174,26 @@ function appendValue(value) {
 
     updateDisplay();
 }
+
+function appendBracket() {
+    const openBrackets = (expression.match(/\(/g) || []).length;
+    const closeBrackets = (expression.match(/\)/g) || []).length;
+    const lastChar = expression.slice(-1);
+
+    justCalculated = false;
+
+    if (
+        openBrackets > closeBrackets &&
+        /[\d)%]/.test(lastChar)
+    ) {
+        expression += ")";
+    } else {
+        if (/[\d)%]/.test(lastChar)) {
+            expression += "×";
+        }
+
+        expression += "(";
+    }
+
+    updateDisplay();
+}
