@@ -224,3 +224,31 @@ body {
     }
 }
 
+@media (max-width: 480px) {
+    .pricing-page {
+        padding: 20px 12px;
+    }
+
+    .pricing-section {
+        padding: 22px 14px;
+    }
+
+    .pricing-header h1 {
+        font-size: 24px;
+    }
+
+    .plan {
+        padding: 22px 16px 18px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
