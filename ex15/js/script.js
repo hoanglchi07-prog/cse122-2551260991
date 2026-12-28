@@ -226,3 +226,21 @@ function showResult() {
         justCalculated = false;
     }
 }
+
+keypad.addEventListener("click", (event) => {
+    const button = event.target.closest("button");
+
+    if (!button) return;
+
+    const { value, action } = button.dataset;
+
+    if (value !== undefined) {
+        appendValue(value);
+    } else if (action === "clear") {
+        clearCalculator();
+    } else if (action === "bracket") {
+        appendBracket();
+    } else if (action === "calculate") {
+        showResult();
+    }
+});
