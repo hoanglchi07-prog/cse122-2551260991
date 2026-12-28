@@ -47,3 +47,22 @@ body {
     font-size: 1.75rem;
     text-align: center;
 }
+
+.calculator {
+    width: 320px;
+    max-width: 100%;
+    padding: 16px;
+    background: var(--calc-body);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.calculator-display {
+    margin-bottom: 16px;
+    padding: 12px 16px;
+    background: var(--screen-bg);
+    color: var(--screen-text);
+    font-family: "Courier New", monospace;
+    text-align: right;
+    border-radius: 10px;
+}
