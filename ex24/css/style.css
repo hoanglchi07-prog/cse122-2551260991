@@ -56,3 +56,23 @@ body {
     background: linear-gradient(135deg, #f0f4ff, var(--color-card));
     box-shadow: var(--shadow-page);
 }
+
+.pricing-header {
+    margin-bottom: 28px;
+    text-align: center;
+}
+
+.pricing-header h1 {
+    margin: 0 0 8px;
+    color: var(--color-text);
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.pricing-header p {
+    margin: 0;
+    color: var(--color-muted);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
