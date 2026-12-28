@@ -1,0 +1,20 @@
+:root {
+    color-scheme: light;
+
+    --bg-page: #f0f1f5;
+    --bg-card: #ffffff;
+    --bg-clock: #000000;
+    --color-greeting: #c62828;
+    --color-text: #1a1a1a;
+
+    --digit-height: 52px;
+    --colon-width: 20px;
+    --greeting-size: 22px;
+    --border-radius: 8px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
