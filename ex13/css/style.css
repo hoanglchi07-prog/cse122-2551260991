@@ -88,3 +88,24 @@ body {
     font-kerning: normal;
     white-space: normal;
 }
+
+@media (max-width: 600px) {
+    :root {
+        --digit-height: 42px;
+        --colon-width: 16px;
+        --greeting-size: 20px;
+    }
+
+    .clock-display {
+        gap: 4px;
+        padding: 10px 8px;
+    }
+}
+
+@media (max-width: 380px) {
+    :root {
+        --digit-height: 34px;
+        --colon-width: 13px;
+        --greeting-size: 18px;
+    }
+}
