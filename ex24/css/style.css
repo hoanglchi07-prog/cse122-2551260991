@@ -115,3 +115,40 @@ body {
     letter-spacing: 0.4px;
 }
 
+.plan h2 {
+    margin: 0 0 8px;
+    color: var(--color-heading);
+    font-size: 20px;
+}
+
+.plan-price {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 4px;
+    margin: 0 0 18px;
+}
+
+.price-value {
+    color: var(--color-price);
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.price-unit {
+    color: var(--color-muted);
+    font-size: 14px;
+}
+
+.plan-features {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+    margin: 0 0 24px;
+    padding: 0;
+    list-style: none;
+}
+
+
