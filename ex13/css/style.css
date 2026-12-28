@@ -55,3 +55,14 @@ body {
     background: var(--bg-clock);
     border-radius: var(--border-radius);
 }
+
+.clock-display img {
+    display: block;
+    width: auto;
+    height: var(--digit-height);
+}
+
+.clock-display .colon {
+    width: var(--colon-width);
+    height: var(--digit-height);
+}
