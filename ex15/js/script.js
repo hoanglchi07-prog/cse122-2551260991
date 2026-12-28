@@ -197,3 +197,32 @@ function appendBracket() {
 
     updateDisplay();
 }
+
+function clearCalculator() {
+    expression = "";
+    justCalculated = false;
+    updateDisplay();
+}
+
+function deleteLastCharacter() {
+    expression = expression.slice(0, -1);
+    justCalculated = false;
+    updateDisplay();
+}
+
+function showResult() {
+    if (expression === "") return;
+
+    try {
+        const result = String(calculateExpression(expression));
+
+        expressionEl.textContent = expression + " =";
+        resultEl.textContent = result;
+
+        expression = result;
+        justCalculated = true;
+    } catch {
+        resultEl.textContent = "Lỗi";
+        justCalculated = false;
+    }
+}
