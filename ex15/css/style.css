@@ -66,3 +66,23 @@ body {
     text-align: right;
     border-radius: 10px;
 }
+
+.expression {
+    min-height: 22px;
+    font-size: 16px;
+    opacity: 0.75;
+    overflow-wrap: anywhere;
+}
+
+.result {
+    font-size: 34px;
+    font-weight: 700;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+.calculator-keypad {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--gap);
+}
